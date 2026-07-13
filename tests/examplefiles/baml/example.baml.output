@@ -1,0 +1,613 @@
+'// BAML golden sample: one file that exercises the language surface used to' Comment.Single
+'\n'          Text.Whitespace
+
+'// validate every highlighter port (TextMate, Sublime, highlight.js, KDE,' Comment.Single
+'\n'          Text.Whitespace
+
+'// tree-sitter) and shipped as the Shiki registry sample. Every construct' Comment.Single
+'\n'          Text.Whitespace
+
+'// below is real syntax taken from the compiler test suite — extend it when' Comment.Single
+'\n'          Text.Whitespace
+
+'// the language grows, and keep it under 100 columns.' Comment.Single
+'\n\n'        Text.Whitespace
+
+'class'       Keyword.Declaration
+' '           Text.Whitespace
+'Resume'      Name.Class
+' '           Text.Whitespace
+'{'           Punctuation
+'\n  '        Text.Whitespace
+'name'        Name
+' '           Text.Whitespace
+'string'      Keyword.Type
+' '           Text.Whitespace
+'@description' Name.Decorator
+'('           Punctuation
+'"'           Literal.String.Double
+'Candidate name' Literal.String.Double
+'"'           Literal.String.Double
+')'           Punctuation
+' '           Text.Whitespace
+'@alias'      Name.Decorator
+'('           Punctuation
+'"'           Literal.String.Double
+'full_name'   Literal.String.Double
+'"'           Literal.String.Double
+')'           Punctuation
+'\n  '        Text.Whitespace
+'email'       Name
+' '           Text.Whitespace
+'string'      Keyword.Type
+'?'           Operator
+'\n  '        Text.Whitespace
+'skills'      Name
+' '           Text.Whitespace
+'string'      Keyword.Type
+'['           Punctuation
+']'           Punctuation
+'\n  '        Text.Whitespace
+'scores'      Name
+' '           Text.Whitespace
+'map'         Keyword.Type
+'<'           Operator
+'string'      Keyword.Type
+','           Punctuation
+' '           Text.Whitespace
+'int'         Keyword.Type
+' '           Text.Whitespace
+'|'           Operator
+' '           Text.Whitespace
+'float'       Keyword.Type
+'>'           Operator
+'\n  '        Text.Whitespace
+'level'       Name
+':'           Punctuation
+' '           Text.Whitespace
+'Level'       Name
+'\n  '        Text.Whitespace
+'@@dynamic'   Name.Decorator
+'\n'          Text.Whitespace
+
+'}'           Punctuation
+'\n\n'        Text.Whitespace
+
+'enum'        Keyword.Declaration
+' '           Text.Whitespace
+'Level'       Name.Class
+' '           Text.Whitespace
+'{'           Punctuation
+'\n  '        Text.Whitespace
+'Junior'      Name
+'\n  '        Text.Whitespace
+'Senior'      Name
+' '           Text.Whitespace
+'@description' Name.Decorator
+'('           Punctuation
+'"'           Literal.String.Double
+'Five or more years' Literal.String.Double
+'"'           Literal.String.Double
+')'           Punctuation
+'\n  '        Text.Whitespace
+'@@description' Name.Decorator
+'('           Punctuation
+'"'           Literal.String.Double
+'Seniority ladder' Literal.String.Double
+'"'           Literal.String.Double
+')'           Punctuation
+'\n'          Text.Whitespace
+
+'}'           Punctuation
+'\n\n'        Text.Whitespace
+
+'interface'   Keyword.Declaration
+' '           Text.Whitespace
+'Scored'      Name.Class
+'<'           Operator
+'T'           Name
+','           Punctuation
+' '           Text.Whitespace
+'E'           Name
+'>'           Operator
+' '           Text.Whitespace
+'{'           Punctuation
+'\n  '        Text.Whitespace
+'function'    Keyword.Declaration
+' '           Text.Whitespace
+'score'       Name.Function
+'('           Punctuation
+'self'        Name.Builtin.Pseudo
+','           Punctuation
+' '           Text.Whitespace
+'value'       Name
+':'           Punctuation
+' '           Text.Whitespace
+'T'           Name
+')'           Punctuation
+' '           Text.Whitespace
+'->'          Operator
+' '           Text.Whitespace
+'float'       Keyword.Type
+' '           Text.Whitespace
+'throws'      Operator.Word
+' '           Text.Whitespace
+'E'           Name
+'\n'          Text.Whitespace
+
+'}'           Punctuation
+'\n\n'        Text.Whitespace
+
+'client'      Keyword.Declaration
+'<'           Punctuation
+'llm'         Keyword.Type
+'>'           Punctuation
+' '           Text.Whitespace
+'GPT4'        Name.Class
+' '           Text.Whitespace
+'{'           Punctuation
+'\n  '        Text.Whitespace
+'provider'    Name
+' '           Text.Whitespace
+'openai'      Name
+'\n  '        Text.Whitespace
+'retry_policy' Keyword.Declaration
+' '           Text.Whitespace
+'SafeRetry'   Name
+'\n  '        Text.Whitespace
+'options'     Name
+' '           Text.Whitespace
+'{'           Punctuation
+'\n    '      Text.Whitespace
+'model'       Name
+' '           Text.Whitespace
+'"'           Literal.String.Double
+'gpt-4o'      Literal.String.Double
+'"'           Literal.String.Double
+'\n    '      Text.Whitespace
+'api_key'     Name
+' '           Text.Whitespace
+'env'         Name.Builtin
+'.'           Punctuation
+'OPENAI_API_KEY' Name.Constant
+'\n  '        Text.Whitespace
+'}'           Punctuation
+'\n'          Text.Whitespace
+
+'}'           Punctuation
+'\n\n'        Text.Whitespace
+
+'retry_policy' Keyword.Declaration
+' '           Text.Whitespace
+'SafeRetry'   Name.Class
+' '           Text.Whitespace
+'{'           Punctuation
+'\n  '        Text.Whitespace
+'max_retries' Name
+' '           Text.Whitespace
+'3'           Literal.Number.Integer
+'\n'          Text.Whitespace
+
+'}'           Punctuation
+'\n\n'        Text.Whitespace
+
+'generator'   Keyword.Declaration
+' '           Text.Whitespace
+'ts_target'   Name.Class
+' '           Text.Whitespace
+'{'           Punctuation
+'\n  '        Text.Whitespace
+'output_type' Name
+':'           Punctuation
+' '           Text.Whitespace
+'"'           Literal.String.Double
+'typescript/node' Literal.String.Double
+'"'           Literal.String.Double
+','           Punctuation
+'\n  '        Text.Whitespace
+'output_dir'  Name
+':'           Punctuation
+' '           Text.Whitespace
+'"'           Literal.String.Double
+'typescript_demo' Literal.String.Double
+'"'           Literal.String.Double
+','           Punctuation
+'\n'          Text.Whitespace
+
+'}'           Punctuation
+'\n\n'        Text.Whitespace
+
+'template_string' Keyword.Declaration
+' '           Text.Whitespace
+'Persona'     Name.Function
+'('           Punctuation
+'role'        Name
+':'           Punctuation
+' '           Text.Whitespace
+'string'      Keyword.Type
+')'           Punctuation
+' '           Text.Whitespace
+'#"'          Literal.String
+'\n  You are a ' Literal.String
+'{{'          Literal.String.Interpol
+' '           Text.Whitespace
+'role'        Name
+' '           Text.Whitespace
+'}}'          Literal.String.Interpol
+' reviewing resumes.\n' Literal.String
+
+'"#'          Literal.String
+'\n\n'        Text.Whitespace
+
+'function'    Keyword.Declaration
+' '           Text.Whitespace
+'ExtractResume' Name.Function
+'('           Punctuation
+'text'        Name
+':'           Punctuation
+' '           Text.Whitespace
+'string'      Keyword.Type
+','           Punctuation
+' '           Text.Whitespace
+'hints'       Name
+':'           Punctuation
+' '           Text.Whitespace
+'string'      Keyword.Type
+'['           Punctuation
+']'           Punctuation
+')'           Punctuation
+' '           Text.Whitespace
+'->'          Operator
+' '           Text.Whitespace
+'Resume'      Name
+' '           Text.Whitespace
+'{'           Punctuation
+'\n  '        Text.Whitespace
+'client'      Keyword.Declaration
+' '           Text.Whitespace
+'GPT4'        Name
+'\n  '        Text.Whitespace
+'prompt'      Name
+' '           Text.Whitespace
+'#"'          Literal.String
+'\n    '      Literal.String
+'{{'          Literal.String.Interpol
+' '           Text.Whitespace
+'Persona'     Name
+'('           Punctuation
+'"recruiter"' Literal.String.Double
+')'           Punctuation
+' '           Text.Whitespace
+'}}'          Literal.String.Interpol
+'\n    '      Literal.String
+'{%'          Comment.Preproc
+' '           Text.Whitespace
+'for'         Keyword
+' '           Text.Whitespace
+'hint'        Name
+' '           Text.Whitespace
+'in'          Keyword
+' '           Text.Whitespace
+'hints'       Name
+' '           Text.Whitespace
+'%}'          Comment.Preproc
+'\n    - Focus on ' Literal.String
+'{{'          Literal.String.Interpol
+' '           Text.Whitespace
+'hint'        Name
+' '           Text.Whitespace
+'}}'          Literal.String.Interpol
+'\n    '      Literal.String
+'{%'          Comment.Preproc
+' '           Text.Whitespace
+'endfor'      Keyword
+' '           Text.Whitespace
+'%}'          Comment.Preproc
+'\n    Extract a structured resume from: ' Literal.String
+'{{'          Literal.String.Interpol
+' '           Text.Whitespace
+'text'        Name
+' '           Text.Whitespace
+'}}'          Literal.String.Interpol
+'\n  '        Literal.String
+'"#'          Literal.String
+'\n'          Text.Whitespace
+
+'}'           Punctuation
+'\n\n'        Text.Whitespace
+
+'function'    Keyword.Declaration
+' '           Text.Whitespace
+'Tally'       Name.Function
+'('           Punctuation
+'v'           Name
+':'           Punctuation
+' '           Text.Whitespace
+'int'         Keyword.Type
+' '           Text.Whitespace
+'|'           Operator
+' '           Text.Whitespace
+'string'      Keyword.Type
+','           Punctuation
+' '           Text.Whitespace
+'items'       Name
+':'           Punctuation
+' '           Text.Whitespace
+'int'         Keyword.Type
+'['           Punctuation
+']'           Punctuation
+')'           Punctuation
+' '           Text.Whitespace
+'->'          Operator
+' '           Text.Whitespace
+'int'         Keyword.Type
+' '           Text.Whitespace
+'{'           Punctuation
+'\n  '        Text.Whitespace
+'const'       Keyword.Declaration
+' '           Text.Whitespace
+'base'        Name
+':'           Punctuation
+' '           Text.Whitespace
+'int'         Keyword.Type
+' '           Text.Whitespace
+'='           Operator
+' '           Text.Whitespace
+'16'          Literal.Number.Integer
+';'           Punctuation
+'\n  '        Text.Whitespace
+'const'       Keyword.Declaration
+' '           Text.Whitespace
+'big'         Name
+' '           Text.Whitespace
+'='           Operator
+' '           Text.Whitespace
+'9007199254740993n' Literal.Number.Integer.Long
+';'           Punctuation
+'\n  '        Text.Whitespace
+'const'       Keyword.Declaration
+' '           Text.Whitespace
+'rate'        Name
+' '           Text.Whitespace
+'='           Operator
+' '           Text.Whitespace
+'1.5e-3'      Literal.Number.Float
+';'           Punctuation
+'\n  '        Text.Whitespace
+'let'         Keyword.Declaration
+' '           Text.Whitespace
+'total'       Name
+':'           Punctuation
+' '           Text.Whitespace
+'int'         Keyword.Type
+' '           Text.Whitespace
+'='           Operator
+' '           Text.Whitespace
+'v'           Name
+' '           Text.Whitespace
+'else'        Keyword
+' '           Text.Whitespace
+'{'           Punctuation
+' '           Text.Whitespace
+'return'      Keyword
+' '           Text.Whitespace
+'base'        Name
+';'           Punctuation
+' '           Text.Whitespace
+'}'           Punctuation
+';'           Punctuation
+'\n  '        Text.Whitespace
+'for'         Keyword
+' '           Text.Whitespace
+'('           Punctuation
+'let'         Keyword.Declaration
+' '           Text.Whitespace
+'item'        Name
+' '           Text.Whitespace
+'in'          Operator.Word
+' '           Text.Whitespace
+'items'       Name
+')'           Punctuation
+' '           Text.Whitespace
+'{'           Punctuation
+'\n    '      Text.Whitespace
+'total'       Name
+' '           Text.Whitespace
+'+='          Operator
+' '           Text.Whitespace
+'item'        Name
+';'           Punctuation
+'\n  '        Text.Whitespace
+'}'           Punctuation
+';'           Punctuation
+'\n  '        Text.Whitespace
+'while'       Keyword
+' '           Text.Whitespace
+'('           Punctuation
+'total'       Name
+' '           Text.Whitespace
+'<'           Operator
+' '           Text.Whitespace
+'100'         Literal.Number.Integer
+')'           Punctuation
+' '           Text.Whitespace
+'{'           Punctuation
+'\n    '      Text.Whitespace
+'total'       Name
+' '           Text.Whitespace
+'='           Operator
+' '           Text.Whitespace
+'total'       Name
+' '           Text.Whitespace
+'*'           Operator
+' '           Text.Whitespace
+'2'           Literal.Number.Integer
+';'           Punctuation
+'\n  '        Text.Whitespace
+'}'           Punctuation
+';'           Punctuation
+'\n  '        Text.Whitespace
+'defer'       Keyword
+' '           Text.Whitespace
+'{'           Punctuation
+'\n    '      Text.Whitespace
+'total'       Name
+';'           Punctuation
+'\n  '        Text.Whitespace
+'}'           Punctuation
+'\n  '        Text.Whitespace
+'match'       Keyword
+' '           Text.Whitespace
+'('           Punctuation
+'v'           Name
+')'           Punctuation
+' '           Text.Whitespace
+'{'           Punctuation
+'\n    '      Text.Whitespace
+'let'         Keyword.Declaration
+' '           Text.Whitespace
+'n'           Name
+':'           Punctuation
+' '           Text.Whitespace
+'int'         Keyword.Type
+' '           Text.Whitespace
+'=>'          Operator
+' '           Text.Whitespace
+'n'           Name
+' '           Text.Whitespace
+'+'           Operator
+' '           Text.Whitespace
+'total'       Name
+','           Punctuation
+'\n    '      Text.Whitespace
+'string'      Keyword.Type
+' '           Text.Whitespace
+'=>'          Operator
+' '           Text.Whitespace
+'total'       Name
+' '           Text.Whitespace
+'-'           Operator
+' '           Text.Whitespace
+'1'           Literal.Number.Integer
+','           Punctuation
+'\n    '      Text.Whitespace
+'_'           Name.Builtin.Pseudo
+' '           Text.Whitespace
+'=>'          Operator
+' '           Text.Whitespace
+'0'           Literal.Number.Integer
+'\n  '        Text.Whitespace
+'}'           Punctuation
+'\n'          Text.Whitespace
+
+'}'           Punctuation
+'\n\n'        Text.Whitespace
+
+'function'    Keyword.Declaration
+' '           Text.Whitespace
+'Describe'    Name.Function
+'('           Punctuation
+'flag'        Name
+':'           Punctuation
+' '           Text.Whitespace
+'bool'        Keyword.Type
+')'           Punctuation
+' '           Text.Whitespace
+'->'          Operator
+' '           Text.Whitespace
+'string'      Keyword.Type
+' '           Text.Whitespace
+'{'           Punctuation
+'\n  '        Text.Whitespace
+'let'         Keyword.Declaration
+' '           Text.Whitespace
+'raw'         Name
+' '           Text.Whitespace
+'='           Operator
+' '           Text.Whitespace
+'##"'         Literal.String
+'raw #'       Literal.String
+'"'           Literal.String
+'quoted'      Literal.String
+'"'           Literal.String
+'# text'      Literal.String
+'"##'         Literal.String
+';'           Punctuation
+'\n  '        Text.Whitespace
+'let'         Keyword.Declaration
+' '           Text.Whitespace
+'ticked'      Name
+' '           Text.Whitespace
+'='           Operator
+' '           Text.Whitespace
+'`'           Literal.String.Backtick
+'backtick with ' Literal.String.Backtick
+'\\`'         Literal.String.Escape
+' escape'     Literal.String.Backtick
+'`'           Literal.String.Backtick
+';'           Punctuation
+'\n  '        Text.Whitespace
+'if'          Keyword
+' '           Text.Whitespace
+'('           Punctuation
+'flag'        Name
+')'           Punctuation
+' '           Text.Whitespace
+'{'           Punctuation
+'\n    '      Text.Whitespace
+'raw'         Name
+'\n  '        Text.Whitespace
+'}'           Punctuation
+' '           Text.Whitespace
+'else'        Keyword
+' '           Text.Whitespace
+'{'           Punctuation
+'\n    '      Text.Whitespace
+'ticked'      Name
+'\n  '        Text.Whitespace
+'}'           Punctuation
+'\n'          Text.Whitespace
+
+'}'           Punctuation
+'\n\n'        Text.Whitespace
+
+'test'        Keyword.Declaration
+' '           Text.Whitespace
+'GoldenExtract' Name.Class
+' '           Text.Whitespace
+'{'           Punctuation
+'\n  '        Text.Whitespace
+'functions'   Name
+' '           Text.Whitespace
+'['           Punctuation
+'ExtractResume' Name
+']'           Punctuation
+'\n  '        Text.Whitespace
+'args'        Name
+' '           Text.Whitespace
+'{'           Punctuation
+'\n    '      Text.Whitespace
+'text'        Name
+' '           Text.Whitespace
+'"'           Literal.String.Double
+'Jane Doe, 12 years of Rust' Literal.String.Double
+'"'           Literal.String.Double
+'\n    '      Text.Whitespace
+'hints'       Name
+' '           Text.Whitespace
+'['           Punctuation
+'"'           Literal.String.Double
+'skills'      Literal.String.Double
+'"'           Literal.String.Double
+','           Punctuation
+' '           Text.Whitespace
+'"'           Literal.String.Double
+'email'       Literal.String.Double
+'"'           Literal.String.Double
+']'           Punctuation
+'\n  '        Text.Whitespace
+'}'           Punctuation
+'\n'          Text.Whitespace
+
+'}'           Punctuation
+'\n'          Text.Whitespace
